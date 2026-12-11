@@ -22,7 +22,7 @@ Built as **Day 1** of a 7-day Python software engineering sprint focused on clea
 ## Project Structure
 
 ```text
-py-day1-log-sanitiser/
+py-log-sanitiser/
 ├── data/
 │   ├── sample_messy.csv           # Sample CSV input containing whitespace, date, and schema anomalies
 │   └── sample_app.log             # Sample application log containing malformed and invalid lines
@@ -50,7 +50,7 @@ py-day1-log-sanitiser/
 ### 1. Clone & Set Up Virtual Environment
 
 ```bash
-git clone https://github.com/<your-username>/py-day1-log-sanitiser.git
+git clone https://github.com/<your-username>/py-log-sanitiser.git
 cd py-day1-log-sanitiser
 
 python3 -m venv .venv
