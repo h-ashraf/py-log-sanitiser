@@ -1,4 +1,4 @@
-# CSV & Log Sanitiser CLI (`py-day1-log-sanitiser`)
+# CSV & Log Sanitiser CLI (`py-log-sanitiser`)
 
 A deterministic, zero-dependency Python command-line utility that ingests messy CSV exports or line-delimited application logs, normalises fields into canonical formats, routes valid records to clean output, and quarantines malformed entries with explicit audit reasons.
 
