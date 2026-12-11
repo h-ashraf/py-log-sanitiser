@@ -1,0 +1,9 @@
+[2026-12-08 09:15:02] INFO auth_service: User 101 authenticated successfully
+[2026-12-08T09:16:45Z]   WARNING   billing_worker:   Retry attempt 1 for invoice #8841  
+[2026/12/08 09:18:10] error payment_gateway: Connection timed out after 5000ms
+[2026-12-08 09:19:00] DEBUG cache_manager: Evicted 42 expired session keys
+[2026-12-08 09:20:11] FATAL core_api: Unhandled exception in worker thread
+
+2026-12-08 09:21:00 INFO Missing brackets around timestamp
+[2026-99-99 25:61:00] ERROR auth_service: Corrupted clock timestamp
+[2026-12-08 09:22:30] INFO user_profile: Updated preferences for user 104

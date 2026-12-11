@@ -1,0 +1,1 @@
+"""Test package for the CSV & Log Sanitiser CLI."""

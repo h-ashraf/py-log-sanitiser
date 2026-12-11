@@ -1,0 +1,10 @@
+user_id,full_name,email,signup_date
+101 ,  Alice   Smith  , ALICE@EXAMPLE.COM , 14/03/2026
+102,Bob Jones,bob.jones@example.com,2026-04-01
+103,  Sarah   Connor ,sarah.connor@sky.net,15-Aug-2026
+104,David   Miller,DAVID.MILLER@WORK.CO.UK,09-22-2026
+abc,Invalid ID User,badid@example.com,2026-05-10
+105,Charlie Brown,not-an-email,05-12-2026
+106,Diana Prince,diana@example.com,31/02/2026
+107,,missing.name@example.com,2026-06-15
+108,Evan Wright,evan@example.com,

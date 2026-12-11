@@ -1,0 +1,6 @@
+user_id,full_name,email,signup_date,rejection_reason
+abc,Invalid ID User,badid@example.com,2026-05-10,INVALID_USER_ID: 'abc'
+105,Charlie Brown,not-an-email,05-12-2026,INVALID_EMAIL: 'not-an-email'
+106,Diana Prince,diana@example.com,31/02/2026,INVALID_DATE: Unparseable or invalid date: '31/02/2026'
+107,,missing.name@example.com,2026-06-15,MISSING_REQUIRED_FIELD: full_name
+108,Evan Wright,evan@example.com,,MISSING_REQUIRED_FIELD: signup_date
